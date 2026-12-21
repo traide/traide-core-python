@@ -785,16 +785,16 @@ wheels = [
 
 [[package]]
 name = "gcloud-aio-storage"
-version = "9.6.5"
+version = "9.6.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
     { name = "cryptography" },
     { name = "gcloud-aio-auth" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/15/be/528ac1d1506eaf4526c2c0039d68dec99b243d50a556cd688968d1498e1a/gcloud_aio_storage-9.6.5.tar.gz", hash = "sha256:44a9529e429d7460f1a55b49a0f77906d988ee68483513abb3c0d66dedf43abd", size = 14309, upload-time = "2026-10-02T12:59:14.278Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ef/d7/357f5b4c79f84aa4c2ab2d2c699efbb8c12f5ff0d5c039521a7a44a7956c/gcloud_aio_storage-9.6.6.tar.gz", hash = "sha256:97e465945aca8c9052bbcfb45858d74f9a7756a20fe7d621a509c8afca3d4fe7", size = 14845, upload-time = "2026-12-16T01:49:19.919Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c3/7d/88c82ec77bbf867734011fa4292c69b11e27c823db3dfb55879e5dbd139f/gcloud_aio_storage-9.6.5-py3-none-any.whl", hash = "sha256:07bf233a065539bebbd1a34ce61505d6dba2b6674f23f8e0319606d2f01111ab", size = 17005, upload-time = "2026-10-02T12:59:15.309Z" },
+    { url = "https://files.pythonhosted.org/packages/59/b0/2066c09b0293a2c18ed238aec933eb3468bad63bd4051f59856415f0a17e/gcloud_aio_storage-9.6.6-py3-none-any.whl", hash = "sha256:563aa2983a798e704441320b3449290e41091e14b3cc8d8bea914ba499c960af", size = 17540, upload-time = "2026-12-16T01:49:17.749Z" },
 ]
 
 [[package]]
